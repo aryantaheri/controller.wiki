@@ -7,9 +7,8 @@ Classes: network flavors
 Protocols: OpenFlow1.3, OVSDB
 
 
-[Code]
+#Code
 My contribution LoC: 8975+1638=10613
-
 ODL controller: 
 https://github.com/aryantaheri/controller
 
@@ -25,11 +24,11 @@ https://github.com/aryantaheri/miniexp
 Processing and Plotting:
 
 
-[Evaluation]
+#Evaluation
 Setup: 5 physical node, 1 whitebox, Fat-tree topology with k-port switches, 5k^2/4+4 virtual switches
 http://www.ux.uis.no/~aryan/docs/dc/vnet-flavor/Summary1.pdf
 http://www.ux.uis.no/~aryan/docs/dc/vnet-flavor/Summary2.eps
 
-[Paper]
+#Paper
 - Early draft, don't expect much
 http://www.ux.uis.no/~aryan/docs/dc/vnet-flavor/vnet-flavours.pdf
